@@ -1,0 +1,40 @@
+body{
+    background-color: rgb(255, 135, 239);
+    color: white;
+    margin: 0;
+    line-height: 1.5;
+    font-family: sans-serif;
+}
+
+header h1{
+   padding: 1em;
+   margin: 0 10%;
+   margin-bottom: 10px;
+   text-align: ;
+   background-color: rgb(1, 189, 214);
+}
+
+section{
+    margin: 0 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+img{
+    width: 80%;
+}
+
+
+footer{
+    margin: 0 auto;
+    text-align: center;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
+
+a{
+    color: white;
+}
